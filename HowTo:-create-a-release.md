@@ -10,15 +10,21 @@
     git merge --no-ff --strategy=ours "release/3.0"
     ```
 
-2. ❗️  Carefully review the changes
+1. ❗️  Carefully review the changes
 
-3. Push the changes and tag them.<br />
-⚠️ You need to set the correct `<tag_name>` and `<tag_version>` (e.g. "4.8.0-preview6.190603.7")
+1. Push the changes.
     ```powershell
     # switch branches and push
     git branch -D "release/3.0"
     git checkout -b "release/3.0"
     git push -u --force --recurse-submodules=check --progress "origin" "release/3.0"
-    git tag -a -m "<tag_version>" "<tag_name>" -- HEAD
-    git push --progress "origin" tag "<tag_name>"
     ```
+1. Create a release tag and push it
+	1. Browse to https://maestro-prod.westus2.cloudapp.azure.com/19/https:%2F%2Fgithub.com%2Fdotnet%2Fcore-sdk/latest/graph and look at the build number and commit of winforms that’s in core-sdk
+	1. Checkout the release/3.0 branch for winforms
+	1. Create a new tag like this: git tag -a 4.8.0-preview6.190603.7 -m "preview 6 tag"
+		1. 4.8.0 because it matches all our previous release tags
+		1. Change the preview number to the current release
+		1. 190603.7 because that matches the build number on the site above
+	1. Push the tag to the origin like this: `git push origin 4.8.0-preview6.190603.7`
+ 
