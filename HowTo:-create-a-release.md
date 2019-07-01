@@ -25,6 +25,6 @@
 	1. Create a new tag like this: git tag -a 4.8.0-preview6.190603.7 -m "preview 6 tag"
 		1. 4.8.0 because it matches all our previous release tags
 		1. Change the preview number to the current release
-		1. 190603.7 because that matches the build number on the site above
+		1. 190603.7 because that matches the build number on the site above (if the Date Produced column for the "winforms" row is old, you'll need to wait for the core-setup build to finish)
 	1. Push the tag to the origin like this: `git push origin 4.8.0-preview6.190603.7`
  
