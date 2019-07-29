@@ -27,4 +27,5 @@
 		1. Change the preview number to the current release
 		1. 190603.7 because that matches the build number on the site above (if the Date Produced column for the "winforms" row is old, you'll need to wait for the core-setup build to finish)
 	1. Push the tag to the origin like this: `git push origin 4.8.0-preview6.190603.7`
- 
+
+1. Update the branding in [eng/Versions.props](https://github.com/dotnet/winforms/blob/master/eng/Versions.props#L6)
