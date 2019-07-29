@@ -19,6 +19,9 @@
     git checkout -b "release/3.0"
     git push -u --force --recurse-submodules=check --progress "origin" "release/3.0"
     ```
+
+1. Update the branding in [eng/Versions.props](https://github.com/dotnet/winforms/blob/master/eng/Versions.props#L6)
+
 1. Create a release tag and push it
 	1. Browse to https://maestro-prod.westus2.cloudapp.azure.com/19/https:%2F%2Fgithub.com%2Fdotnet%2Fcore-sdk/latest/graph and look at the build number and commit of winforms that’s in core-sdk
 	1. Checkout the release/3.0 branch for winforms
@@ -27,5 +30,3 @@
 		1. Change the preview number to the current release
 		1. 190603.7 because that matches the build number on the site above (if the Date Produced column for the "winforms" row is old, you'll need to wait for the core-setup build to finish)
 	1. Push the tag to the origin like this: `git push origin 4.8.0-preview6.190603.7`
-
-1. Update the branding in [eng/Versions.props](https://github.com/dotnet/winforms/blob/master/eng/Versions.props#L6)
