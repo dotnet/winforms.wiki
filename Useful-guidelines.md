@@ -1,3 +1,7 @@
+#### Q: What are xml-doc guidelines?
+
+**A:** Please refer to https://github.com/dotnet/dotnet-api-docs/wiki
+
 #### Q: Should interop imports be declared as `public`?
 
 **A:** No, interop imports should all be internal to match the CoreCLR/FX convention. 
