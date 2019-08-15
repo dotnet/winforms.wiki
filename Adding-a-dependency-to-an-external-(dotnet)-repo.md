@@ -34,6 +34,6 @@ Here are the steps I did to add this dependency to our repo:
 <SystemResourcesExtensionsPackageVersion>4.6.0-preview9.19409.17</SystemResourcesExtensionsPackageVersion>
 ```
 
-Note that the Xml element name in Versions.props needs to match the dependency name from Version.Details.xml, with the periods removed, and with “PackageVersion” appended at the end.
+	* Note that the Xml element name in Versions.props needs to match the dependency name from Version.Details.xml, with the periods removed, and with “PackageVersion” appended at the end.
 
 6. Run `.\build` from the repo root to perform a restore and the package reference will resolve correctly :)
