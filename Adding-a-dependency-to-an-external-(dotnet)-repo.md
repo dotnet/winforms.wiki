@@ -13,6 +13,6 @@ Here are the steps I did to add this dependency to our repo:
 ``` 
 
 2. Now I had to find where this package comes from. 
-	* Version.Details.xml contains all the dependencies we consume from other repos, so I started there.
+	* [Version.Details.xml](https://github.com/dotnet/winforms/blob/master/eng/Version.Details.xml) contains all the dependencies we consume from other repos, so I started there.
 	* I saw a bunch of System.* packages that come from corefx so I tried looking there
 	* Sure enough, I found https://github.com/dotnet/corefx/tree/master/src/System.Resources.Extensions
