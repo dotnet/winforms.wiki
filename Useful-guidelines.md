@@ -1,3 +1,5 @@
+# Documentation
+
 #### Q: What are xml-doc guidelines?
 
 **A:** Please refer to https://github.com/dotnet/dotnet-api-docs/wiki
@@ -5,8 +7,9 @@
 
 #### Q: How breaking changes are documented?
 
-**A:** Any PRs that contain (potentially) breaking changes must be labelled with `documentation: breaking` label.
+**A:** Any PRs that contain (potentially) breaking changes must be labelled with `documentation: breaking` label.<br />
 Furthermore all breaking changes must be documented via https://github.com/dotnet/docs/issues/new?template=doc-breaking-change.md
+
 
 
 # P/Invoke and COM imports
@@ -16,15 +19,28 @@ Furthermore all breaking changes must be documented via https://github.com/dotne
 **A:** No, interop imports should all be internal to match the CoreCLR/FX convention. 
 
 
+
+#### Q: Should interop imports use `BOOL` vs `bool`?
+
+**A:** `BOOL` requires no marshaling, `bool` does.<br />
+`bool` is marshaled as `BOOL` (`UnmangedType.Bool`) in P/Invokes, and `VARIANT_BOOL` (`UnmanagedType.VariantBool`) in COM imports.
+
+
+
 #### Q: When to use the `ExactSpelling` field and an explicit `W` in `DllImportAttribute`s?
 
-**A:** If there aren't any `strings` or `char`s then `Charset` isn't useful. `Charset` is `Ansi` by default so we should always be setting it as we'll almost always want it and we'll want to be super explicit when we don't. For the APIs that have a `A/W` it's best to be explicit to avoid the probing.
+**A:** If there aren't any `strings` or `char`s then `Charset` isn't useful.<br />
+`Charset` is `Ansi` by default so we should always be setting it as we'll almost always want it and we'll want to be super explicit when we don't. For the APIs that have a `A/W` it's best to be explicit to avoid the probing.
+
+
 
 #### Q: What's the difference between MarshalAs for `.IUnknown`, `.IDispatch` and `.Interface`?
 
-**A:** Everything in COM derives from `IUnknown`. Only some classes support `IDispatch` (which derives from `IUnknown`).
-https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for-objects goes into detail here, but the gist is that object by default marshals as `VARIANT`, which is almost always _not_ what we want.
+**A:** Everything in COM derives from `IUnknown`. Only some classes support `IDispatch` (which derives from `IUnknown`).<br />
+https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for-objects goes into detail here, but the gist is that object by default marshals as `VARIANT`, which is almost always _not_ what we want.<br />
 If we don't use `object` and use a `ComImport` interface you don't need anything.
+
+
 
 #### Q: So what is the practical difference then between things like `.Interface`, `.IUnknown` and `.IDispatch` marshalling? Surely if all interfaces implement `IUnknown` then there is no difference?
 
