@@ -9,6 +9,8 @@
 Furthermore all breaking changes must be documented via https://github.com/dotnet/docs/issues/new?template=doc-breaking-change.md
 
 
+# P/Invoke and COM imports
+
 #### Q: Should interop imports be declared as `public`?
 
 **A:** No, interop imports should all be internal to match the CoreCLR/FX convention. 
@@ -17,3 +19,23 @@ Furthermore all breaking changes must be documented via https://github.com/dotne
 #### Q: When to use the `ExactSpelling` field and an explicit `W` in `DllImportAttribute`s?
 
 **A:** If there aren't any `strings` or `char`s then `Charset` isn't useful. `Charset` is `Ansi` by default so we should always be setting it as we'll almost always want it and we'll want to be super explicit when we don't. For the APIs that have a `A/W` it's best to be explicit to avoid the probing.
+
+#### Q: What's the difference between MarshalAs for `.IUnknown`, `.IDispatch` and `.Interface`?
+
+**A:** Everything in COM derives from `IUnknown`. Only some classes support `IDispatch` (which derives from `IUnknown`).
+https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for-objects goes into detail here, but the gist is that object by default marshals as `VARIANT`, which is almost always _not_ what we want.
+If we don't use `object` and use a `ComImport` interface you don't need anything.
+
+#### Q: So what is the practical difference then between things like `.Interface`, `.IUnknown` and `.IDispatch` marshalling? Surely if all interfaces implement `IUnknown` then there is no difference?
+
+**A:** Which of the 3 you use depends on the C signature:
+
+* C signature is IUnknown, use `IUnknown`
+* C signature is IDispatch, use `IDispatch`
+* C signature is some interface, use `Interface` and make sure the C# type is actually a matching COM import
+
+`IUnknown` vs. `IDispatch` depends on the C signature. Some methods explicitely have an `IDispatch` in the signature, so if you pass an `IUnknown` you get an access violation if the method actually calls into it because it has less methods than `IDispatch`. As said above not all COM objects implement `IDispatch` so I'd only use it when the signature actually demands it, though passing an `IDispatch` when only `IUnknown` is demanded doesn't harm anything (assuming the thing you pass actually implements `IDispatch`).
+
+When a C signature demands an explicit interface (and not just an `IUnknown` or `IDispatch`) then you as the caller need to do the QueryInterface for that interface, which is when you need to use `Interface` - it will look at the C# type (which must be a ComImport interface) and QueryInterface for the GUID on the interface. If you don't do that and use `IUnknown` or `IDispatch` then you'll get access violations when the called method tries to call anything on the interface.
+
+Note that the reverse is less problematic, for example you can always pass a more specific interface when the caller is just expecting IUnknown.
