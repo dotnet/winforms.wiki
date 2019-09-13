@@ -23,7 +23,7 @@
 1. Update the branding in [eng/Versions.props](https://github.com/dotnet/winforms/blob/master/eng/Versions.props#L6)
 
 1. Create a release tag and push it
-	1. Browse to https://maestro-prod.westus2.cloudapp.azure.com/19/https:%2F%2Fgithub.com%2Fdotnet%2Fcore-sdk/latest/graph and look at the build number and commit of winforms that’s in core-sdk
+	1. Browse to [Core SDK latest](https://maestro-prod.westus2.cloudapp.azure.com/19/https:%2F%2Fgithub.com%2Fdotnet%2Fcore-sdk/latest/graph) or [Core setup latest](https://maestro-prod.westus2.cloudapp.azure.com/19/https:%2F%2Fgithub.com%2Fdotnet%2Fcore-setup/latest/graph) and look at the build number and commit of winforms that’s in core-sdk
 	1. Checkout the release/3.0 branch for winforms
 	1. Create a new tag like this: git tag -a 4.8.0-preview6.190603.7 -m "preview 6 tag"
 		1. 4.8.0 because it matches all our previous release tags
