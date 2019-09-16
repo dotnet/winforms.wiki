@@ -54,4 +54,12 @@ If we don't use `object` and use a `ComImport` interface you don't need anything
 
 When a C signature demands an explicit interface (and not just an `IUnknown` or `IDispatch`) then you as the caller need to do the QueryInterface for that interface, which is when you need to use `Interface` - it will look at the C# type (which must be a ComImport interface) and QueryInterface for the GUID on the interface. If you don't do that and use `IUnknown` or `IDispatch` then you'll get access violations when the called method tries to call anything on the interface.
 
-Note that the reverse is less problematic, for example you can always pass a more specific interface when the caller is just expecting IUnknown.
+Note that the reverse is less problematic, for example you can always pass a more specific interface when the caller is just expecting `IUnknown`.
+
+
+
+#### Q: In what scenario do we need to decorate members with `MarshalAs(Interface)`?
+
+**A:** You only need to do it for `object`, which marshals as variant by default. If you're returning/passing a COM interface it marshals as interface.
+`object` its [equivalent](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.unmanagedtype?view=netframework-4.8) to `[MarshalAs(IUnknown)]` because you can't specify the IID to query for:
+ > This member produces the same behavior as IUnknown when you apply it to the Object data type.
