@@ -24,7 +24,7 @@ Furthermore all breaking changes must be documented via https://github.com/dotne
 
 **A:** `BOOL` requires no marshaling, `bool` does.<br />
 `bool` is marshaled as `BOOL` (`UnmangedType.Bool`) in P/Invokes, and `VARIANT_BOOL` (`UnmanagedType.VariantBool`) in COM imports.
-
+.NET bool is never blitted, it is always marshalled, and by default as 'int'. You can add the `[MarshalAs]` to tell it otherwise, or use our "native" wrapper enums.
 
 
 #### Q: When to use the `ExactSpelling` field and an explicit `W` in `DllImportAttribute`s?
