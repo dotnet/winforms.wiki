@@ -30,3 +30,13 @@
 		1. Change the preview number to the current release
 		1. 190603.7 because that matches the build number on the site above (if the Date Produced column for the "winforms" row is old, you'll need to wait for the core-setup build to finish)
 	1. Push the tag to the origin like this: `git push origin 4.8.0-preview6.190603.7`
+
+
+
+
+# Tagging release
+1. browse to https://maestro-prod.westus2.cloudapp.azure.com/
+2. select the correct channel
+3. select dotnet/core-setup
+4. The `winforms` line shows what commit made it into core-setup, that's the commit that needs to be tagged. Use the build number from that page to figure out what goes in the tag
+
