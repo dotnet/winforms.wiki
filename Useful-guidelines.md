@@ -27,10 +27,16 @@ Furthermore all breaking changes must be documented via https://github.com/dotne
 .NET bool is never blitted, it is always marshalled, and by default as 'int'. You can add the `[MarshalAs]` to tell it otherwise, or use our "native" wrapper enums.
 
 
-#### Q: When to use the `ExactSpelling` field and an explicit `W` in `DllImportAttribute`s?
+#### Q: When to declare `Charset` in `DllImportAttribute`s?
 
 **A:** If there aren't any `strings` or `char`s then `Charset` isn't useful.<br />
 `Charset` is `Ansi` by default so we should always be setting it as we'll almost always want it and we'll want to be super explicit when we don't. For the APIs that have a `A/W` it's best to be explicit to avoid the probing.
+
+
+
+#### Q: When to use the `ExactSpelling` field and an explicit `W` in `DllImportAttribute`s?
+
+**A:** For the APIs that have a `A/W` it's best to be explicit to avoid the probing. As a general rule, we set `ExactSpelling=true` for all p/invokes.
 
 
 
