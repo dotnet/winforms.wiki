@@ -69,3 +69,12 @@ Note that the reverse is less problematic, for example you can always pass a mor
 **A:** You only need to do it for `object`, which marshals as variant by default. If you're returning/passing a COM interface it marshals as interface.
 `object` its [equivalent](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.unmanagedtype?view=netframework-4.8) to `[MarshalAs(IUnknown)]` because you can't specify the IID to query for:
  > This member produces the same behavior as IUnknown when you apply it to the Object data type.
+
+
+
+#### Q: Do I need to keep a callback alive while it is marshaled to a native call?
+
+**A:** No, it is not necessary if a delegate doesn't outlive a method call. [Marshaling a Delegate as a Callback Method](https://docs.microsoft.com/en-us/dotnet/framework/interop/marshaling-a-delegate-as-a-callback-method) says:
+> When you use a delegate inside a call, the common language runtime protects the delegate from being garbage collected for the duration of that call.
+
+
