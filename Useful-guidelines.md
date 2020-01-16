@@ -14,6 +14,8 @@ Furthermore all breaking changes must be documented via https://github.com/dotne
 
 # P/Invoke and COM imports
 
+.NET Runtime guidelines: https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/interop-pinvokes.md#windows-specific
+
 #### Q: Should interop imports be declared as `public`?
 
 **A:** No, interop imports should all be internal to match the CoreCLR/FX convention. 
