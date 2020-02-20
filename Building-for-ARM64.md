@@ -1,5 +1,3 @@
-# Building for ARM64
-
 Windows Forms does not officially support native ARM64 yet. Windows10 running on ARM64 includes x86 emulation, so x86 Windows Forms binaries will work on an ARM64 device.
 However, there have been requests for instructions on how to generate native ARM64 Windows Forms binaries, so here there are. 😄 
 
