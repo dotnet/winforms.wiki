@@ -20,7 +20,7 @@ If you are building on an x64 machine, you can use the x64 .net core sdk:
 
 1. Run `.\build` once in order to download/install the sdk specified in the `global.json`
 1. Run `.\.dotnet\dotnet build -r win-arm64`
-  * This will generate the winforms arm64 binaries. The folder we're interested in is at `.\artifacts\bin\WinformsControlsTest\Debug\netcoreapp3.1\win-arm64`
+   * This will generate the winforms arm64 binaries. The folder we're interested in is at `.\artifacts\bin\WinformsControlsTest\Debug\netcoreapp3.1\win-arm64`
 1. Double click `WinformsControlsTest.exe` in the folder above. You should see a windows error that looks like this:
         ```
         This app can't run on your PC
@@ -33,13 +33,13 @@ If you are building on an x64 machine, you can use the x64 .net core sdk:
 If you are building on an arm64 machine, you must use the x86 .net core sdk:
 
 1. Install the ***x86*** .net core SDK manually from https://dotnet.microsoft.com/download/dotnet-core/3.1.
-  * This is needed because the build scripts try to install the x64 one, which is wrong.
-  * You might also need to install the x86 sdk into the .dotnet folder, like this: `.\eng\common\dotnet-install.cmd -runtime "dotnet" -version "your.version.number" -architecture x86`
+   * This is needed because the build scripts try to install the x64 one, which is wrong.
+   * You might also need to install the x86 sdk into the .dotnet folder, like this: `.\eng\common\dotnet-install.cmd -runtime "dotnet" -version "your.version.number" -architecture x86`
 1. Change the versions in `global.json` to match the version you installed.
-  * You should be changing tools.dotnet and sdk.version
+   * You should be changing tools.dotnet and sdk.version
 1. Run `.\.dotnet\x86\dotnet build -r win-arm64`
-		This will generate the winforms arm64 binaries. The folder we're interested in is at `.\artifacts\bin\WinformsControlsTest\Debug\netcoreapp3.1\win-arm64`
-	6. Double click WinformsControlsTest.exe in the folder above. It should start up a form with buttons on it which you can click on to test the app.
+   * This will generate the winforms arm64 binaries. The folder we're interested in is at `.\artifacts\bin\WinformsControlsTest\Debug\netcoreapp3.1\win-arm64`
+1. Double click `WinformsControlsTest.exe` in the folder above. It should start up a form with buttons on it which you can click on to test the app.
 
 ## Gotchas
 
