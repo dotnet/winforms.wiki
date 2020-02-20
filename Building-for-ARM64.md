@@ -7,10 +7,10 @@ We will be building an application called WinformsControlsTest, contained within
 
 1. Clone the repo at https://github.com/dotnet/winforms (I only tested with the release/3.1 branch)
 1. Remove `.\src\System.Windows.Forms\tests\IntegrationTests\WinFormsControlsClassicTests\WinFormsControlsClassicTests.csproj` from WinForms.sln.
-  * This project doesn't build right for arm64 and is just some old tests that are not required. Make sure to save the .sln.
-  * You can do this through Visual Studio by right clicking on the project in Solution Explorer and clicking on Remove
-  * You can also do this from the command line, see https://andrewlock.net/creating-and-editing-solution-files-with-the-net-cli/#removing-a-project-from-a-solution-file for details. 
-    * NOTE: you have to install the sdk in step 3 below first
+   * This project doesn't build right for arm64 and is just some old tests that are not required. Make sure to save the .sln.
+   * You can do this through Visual Studio by right clicking on the project in Solution Explorer and clicking on Remove
+   * You can also do this from the command line, see https://andrewlock.net/creating-and-editing-solution-files-with-the-net-cli/#removing-a-project-from-a-solution-file for details. 
+     * NOTE: you have to install the sdk in step 3 below first
 
 At this point, the instructions differ slightly depending on the architecture of the machine you are building on.
 
