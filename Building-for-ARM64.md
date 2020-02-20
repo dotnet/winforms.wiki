@@ -45,6 +45,6 @@ If you are building on an arm64 machine, you must use the x86 .net core sdk:
 
 Note that the WinformsControlsTest is a self-contained app, meaning you don't need to install the .net core runtime for it to work. If you are developing a non-self-contained app, you will also need to install an appropriate runtime using something like this:
 
-	`.\eng\common\dotnet-install.cmd -runtime "dotnet" -version "3.1.0-preview3.19551.4" -architecture arm64`
+	.\eng\common\dotnet-install.cmd -runtime "dotnet" -version "3.1.0-preview3.19551.4" -architecture arm64
 
 Just replace version with the version of the runtime you want to install.
