@@ -1,6 +1,8 @@
 Build
 * Dependencies
   * [Adding an external dependency](https://github.com/dotnet/winforms/wiki/Adding-a-dependency-to-an-external-(dotnet)-repo)
+* ARM64
+  * [Building for ARM64](https://github.com/dotnet/winforms/wiki/Building-for-ARM64)
 
 Packaging
 * Intellisense
