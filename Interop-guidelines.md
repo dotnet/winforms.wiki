@@ -94,7 +94,9 @@ Note that the reverse is less problematic, for example you can always pass a mor
 
 #### Q: Do I need to keep a callback alive while it is marshaled to a native call?
 
-**A:** No, it is not necessary if a delegate doesn't outlive a method call. [Marshaling a Delegate as a Callback Method](https://docs.microsoft.com/en-us/dotnet/framework/interop/marshaling-a-delegate-as-a-callback-method) says:
+**A:** Strictly speaking it is not necessary if a delegate doesn't outlive a method call. [Marshaling a Delegate as a Callback Method](https://docs.microsoft.com/en-us/dotnet/framework/interop/marshaling-a-delegate-as-a-callback-method) says:
 > When you use a delegate inside a call, the common language runtime protects the delegate from being garbage collected for the duration of that call.
+
+However we do want to use `GC.KeepAlive` until after the native call is returned. [See](https://github.com/dotnet/winforms/pull/2851#discussion_r386132880) for more details.
 
 
