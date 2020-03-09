@@ -1,6 +1,6 @@
 # P/Invoke and COM imports
 
-READ First: **.NET Runtime guidelines**: https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/interop-pinvokes.md#windows-specific
+READ First: [**.NET Runtime guidelines**](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/interop-pinvokes.md#windows-specific)
 
 
 ---- 
@@ -63,7 +63,7 @@ var marshalOffset = Marshal.OffsetOf<Sample>(nameof(Sample.c)); // 8
 #### Q: What's the difference between MarshalAs for `.IUnknown`, `.IDispatch` and `.Interface`?
 
 **A:** Everything in COM derives from `IUnknown`. Only some classes support `IDispatch` (which derives from `IUnknown`).<br />
-https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for-objects goes into detail here, but the gist is that object by default marshals as `VARIANT`, which is almost always _not_ what we want.<br />
+The [documentation](https://docs.microsoft.com/dotnet/framework/interop/default-marshaling-for-objects) goes into detail here, but the gist is that object by default marshals as `VARIANT`, which is almost always _not_ what we want.<br />
 If we don't use `object` and use a `ComImport` interface you don't need anything.
 
 ---- 
@@ -87,14 +87,14 @@ Note that the reverse is less problematic, for example you can always pass a mor
 #### Q: In what scenario do we need to decorate members with `MarshalAs(Interface)`?
 
 **A:** You only need to do it for `object`, which marshals as variant by default. If you're returning/passing a COM interface it marshals as interface.
-`object` its [equivalent](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.unmanagedtype?view=netframework-4.8) to `[MarshalAs(IUnknown)]` because you can't specify the IID to query for:
+`object` its [equivalent](https://docs.microsoft.com/dotnet/api/system.runtime.interopservices.unmanagedtype) to `[MarshalAs(IUnknown)]` because you can't specify the IID to query for:
  > This member produces the same behavior as IUnknown when you apply it to the Object data type.
 
 ---- 
 
 #### Q: Do I need to keep a callback alive while it is marshaled to a native call?
 
-**A:** Strictly speaking it is not necessary if a delegate doesn't outlive a method call. [Marshaling a Delegate as a Callback Method](https://docs.microsoft.com/en-us/dotnet/framework/interop/marshaling-a-delegate-as-a-callback-method) says:
+**A:** Strictly speaking it is not necessary if a delegate doesn't outlive a method call. [Marshaling a Delegate as a Callback Method](https://docs.microsoft.com/dotnet/framework/interop/marshaling-a-delegate-as-a-callback-method) says:
 > When you use a delegate inside a call, the common language runtime protects the delegate from being garbage collected for the duration of that call.
 
 However we do want to use `GC.KeepAlive` until after the native call is returned. [See](https://github.com/dotnet/winforms/pull/2851#discussion_r386132880) for more details.
