@@ -1,6 +1,6 @@
 # P/Invoke and COM imports
 
-READ First: [**.NET Runtime guidelines**](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/interop-pinvokes.md#windows-specific)
+READ First: [**Native interoperability best practices**](https://docs.microsoft.com/en-us/dotnet/standard/native-interop/best-practices)
 
 
 ---- 
