@@ -10,7 +10,7 @@
   * [Building for ARM64](https://github.com/dotnet/winforms/wiki/Building-for-ARM64)
 
 ## Packaging
-* Intellisense
-  * [Incorporate Intellisense XML into ref assembly NuGet packages](https://github.com/dotnet/winforms/wiki/Incorporate-Intellisense-XML-into-ref-assembly-NuGet-packages)
-* API Compatability
-  * [Regenerate the ApiCompatBaseline file](https://github.com/dotnet/winforms/wiki/Regenerate-the-ApiCompatBaseline-file)
+* [Regenerate the ApiCompatBaseline file](https://github.com/dotnet/winforms/wiki/Regenerate-the-ApiCompatBaseline-file)
+
+## How to...
+* [Building "old" commits](https://github.com/dotnet/winforms/wiki/Building-and-debugging-old-builds)
