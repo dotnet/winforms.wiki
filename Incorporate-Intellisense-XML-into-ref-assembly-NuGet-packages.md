@@ -1,1 +1,0 @@
-https://github.com/dotnet/wpf/pull/979
