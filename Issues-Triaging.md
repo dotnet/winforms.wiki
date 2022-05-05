@@ -7,7 +7,7 @@ The bot is monitoring all issues labeled ":mailbox_with_no_mail: **waiting-autho
 ## Categorizing Issues
 Labels are used quite extensively in the repo. Some labels represent areas of functionality, some - act as markers of business flows, and some act as indicators to the team and the community about the state of an issue or a pull-request.
 
-For example, the most common labels you likely encounter:
+For example, the most common labels you likely to encounter:
 
 Label | Description
 --|--
