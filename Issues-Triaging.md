@@ -17,5 +17,9 @@ Label | Description
 [enhancement](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aenhancement) | Product code improvement that does NOT require public API changes/additions
 [up-for-grabs](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aup-for-grabs) | Good issue for external contributors
 [good first issue](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22good+first+issue%22) | Issue should be easy to implement, good for first-time contributors
+[ready-to-merge](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aready-to-merge) | Pull-request has been reviewed by one of the team members, but expects more reviews from the team
+[api-suggestion](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aapi-suggestion) | Early API idea and discussion, it is NOT ready for implementation
+[api-ready-for-review](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aapi-ready-for-review) | The proposed API was reviewed by the team, and it is sent to the API Review Board
+[api-approved](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aapi-approved) | API was approved, it can be implemented
 [servicing-consider](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aservicing-consider) | The fix is deemed as meeting the servicing requirements, and presented to the servicing committee
 [servicing-approved](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aservicing-approved) | The fix is approved by the servicing committee for servicing
