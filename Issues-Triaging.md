@@ -2,7 +2,7 @@ Triaging an issue is a multi-step process that is collaboratively performed by t
 
 ## Requesting Information
 If an issue lacks information that we need to understand the issue, we assign the ":mailbox_with_no_mail: **waiting-author-feedback**" label. 
-The bot is monitoring all issues labeled ":mailbox_with_no_mail: **waiting-author-feedback**". If we don't receive the needed information within 14 days, the bot will add another label - ":zzz: **no-recent-activity**". If another 7 days pass without the feedback, the bot closes the issue.
+The bot is monitoring all issues labeled ":mailbox_with_no_mail: **waiting-author-feedback**". If we don't receive the needed information within **14 days**, the bot will add another label - ":zzz: **no-recent-activity**". If another **7 days** pass without the feedback, the bot closes the issue.
 
 ## Categorizing Issues
 
@@ -42,6 +42,6 @@ Milestone | Description
 
 ## Up-for-grabs issues
 
-Despite all the best efforts the team is able to work only on so many issues, which means that some issues do not meet the bar for the team's backlog. If the team feels that an issue may generally be useful, the team would consider community contributions addressing these issues. Such issues are marked as "**up-for-grabs**" and are assigned to `**Up-for-grabs**` milestone.
+Despite all the best efforts the team is able to work only on so many issues, which means that some issues do not meet the bar for the team's backlog. If the team feels that an issue may generally be useful, the team would consider community contributions addressing these issues. Such issues are marked as "**up-for-grabs**" and are assigned to **`Up-for-grabs`** milestone.
 
-Any member of the community is welcome to volunteer to work on a fix, and, in this case, the issue will be assigned to the volunteer. If the issue hasn't attracted a volunteer within 120 days, the bot will add another label - ":zzz: **no-recent-activity**". If another 60 days pass without an assigned volunteer, the bot closes the issue.
+Any member of the community is welcome to volunteer to work on a fix, and, in this case, the issue will be assigned to the volunteer. If the issue hasn't attracted a volunteer within **120 days**, the bot will add another label - ":zzz: **no-recent-activity**". If another **60 days** pass without an assigned volunteer, the bot closes the issue.
