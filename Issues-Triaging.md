@@ -9,7 +9,9 @@ Labels are used quite extensively in the repo. Some labels represent areas of fu
 For example, the most common you likely encounter:
 Lable | Description
 --|--
-:mailbox_with_no_mail: waiting-author-feedback | There is a missing information or there are unanswered questions
+[:mailbox_with_no_mail: waiting-author-feedback]() | There is a missing information or there are unanswered questions
+[waiting-on-team](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Awaiting-on-team) | There are questions to or outstanding actions that are waiting for the team's input
 [:beetle: bug](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22%3Abeetle%3A+bug%22) | The issue is recognized as a bug
 [enhancement](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aenhancement) | Product code improvement that does NOT require public API changes/additions
+[up-for-grabs](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aup-for-grabs) | Good issue for external contributors
 [good first issue](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22good+first+issue%22) | Issue should be easy to implement, good for first-time contributors
