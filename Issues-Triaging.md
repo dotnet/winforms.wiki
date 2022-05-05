@@ -3,3 +3,13 @@ Triaging an issue is a multi-step process that is collaboratively performed by t
 ## Requesting Information
 If an issue lacks information that we need to understand the issue, we assign the ":mailbox_with_no_mail: **waiting-author-feedback**" label. 
 The bot is monitoring all issues labeled ":mailbox_with_no_mail: **waiting-author-feedback**". If we don't receive the needed information within 14 days, the bot will add another label - ":zzz: **no-recent-activity**". If another 7 days pass without the feedback, the bot closes the issue.
+
+## Categorizing Issues
+Labels are used quite extensively in the repo. Some labels represent areas of functionality, some - act as markers of business flows, and some act as indicators to the team and the community about the state of an issue or a pull-request.
+For example, the most common you likely encounter:
+Lable | Description
+--|--
+:mailbox_with_no_mail: waiting-author-feedback | There is a missing information or there are unanswered questions
+[:beetle: bug](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22%3Abeetle%3A+bug%22) | The issue is recognized as a bug
+[enhancement](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aenhancement) | Product code improvement that does NOT require public API changes/additions
+[good first issue](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22good+first+issue%22) | Issue should be easy to implement, good for first-time contributors
