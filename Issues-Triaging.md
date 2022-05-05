@@ -5,12 +5,15 @@ If an issue lacks information that we need to understand the issue, we assign th
 The bot is monitoring all issues labeled ":mailbox_with_no_mail: **waiting-author-feedback**". If we don't receive the needed information within 14 days, the bot will add another label - ":zzz: **no-recent-activity**". If another 7 days pass without the feedback, the bot closes the issue.
 
 ## Categorizing Issues
+
+### Labels
 Labels are used quite extensively in the repo. Some labels represent areas of functionality, some - act as markers of business flows, and some act as indicators to the team and the community about the state of an issue or a pull-request.
 
 For example, the most common labels you likely to encounter:
 
 Label | Description
 --|--
+[untriaged](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Auntriaged) | The team is yet to triage the issue
 [:mailbox_with_no_mail: waiting-author-feedback]() | There is a missing information or there are unanswered questions
 [waiting-on-team](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Awaiting-on-team) | There are questions to or outstanding actions that are waiting for the team's input
 [waiting-review](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Awaiting-review) | The issue or pull-request is waiting for the team's review
@@ -24,3 +27,15 @@ Label | Description
 [api-approved](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aapi-approved) | API was approved, it can be implemented
 [servicing-consider](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aservicing-consider) | The fix is deemed as meeting the servicing requirements, and presented to the servicing committee
 [servicing-approved](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aservicing-approved) | The fix is approved by the servicing committee for servicing
+
+### Milestones
+
+In addition to milestones representing our iterations and releases, we have three milestones with special meaning.
+
+Milestone | Description
+--|--|
+`<Current release milestone>`<br/>(e.g., `7.0 Preview5`) | Issues that the team is committed to fix in the given milestone. 
+`<Current release>`<br/>(e.g., `.NET 7.0`) | Issues that the team plans to address in the given release.<br/>This commitment is the team's "best attempt", and despite all the best efforts this may not happen.
+[`Future`](https://github.com/dotnet/winforms/milestone/2) | The team is in favor of implementing the feature request/fix the issue.<br/>However, due to ongoing priorities these aren't expected to be worked on in the current release.
+[`Up-for-grabs`](https://github.com/dotnet/winforms/milestone/70) | This milestone contains issues that do not meet the bar for the team's backlog.<br/> However, the team recognizes these issues may generally be useful and would consider community contributions addressing these issues.
+[`VS release`](https://github.com/dotnet/winforms/milestone/28) | Issues with Visual Studio Windows Forms out-of-process designer.
