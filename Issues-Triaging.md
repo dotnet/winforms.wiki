@@ -40,8 +40,8 @@ Milestone | Description
 [`Help wanted`](https://github.com/dotnet/winforms/milestone/70) | This milestone contains issues that do not meet the bar for the team's backlog.<br/> However, the team recognizes these issues may generally be useful and would consider community contributions addressing these issues.
 [`VS release`](https://github.com/dotnet/winforms/milestone/28) | Issues with Visual Studio Windows Forms out-of-process designer.
 
-## Up-for-grabs issues
+## "Help wanted" issues
 
-Despite all the best efforts the team is able to work only on so many issues, which means that some issues do not meet the bar for the team's backlog. If the team feels that an issue may generally be useful, the team would consider community contributions addressing these issues. Such issues are marked as "**up-for-grabs**" and are assigned to **`Up-for-grabs`** milestone.
+Despite all the best efforts the team is able to work only on so many issues, which means that some issues do not meet the bar for the team's backlog. If the team feels that an issue may generally be useful, the team would consider community contributions addressing these issues. Such issues are marked as "**help wanted**" and are assigned to **`Help wanted`** milestone.
 
 Any member of the community is welcome to volunteer to work on a fix, and, in this case, the issue will be assigned to the volunteer. If the issue hasn't attracted a volunteer within **120 days**, the bot will add another label - ":zzz: **no-recent-activity**". If another **60 days** pass without an assigned volunteer, the bot closes the issue.
