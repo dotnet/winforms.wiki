@@ -37,7 +37,7 @@ Milestone | Description
 `<Current release milestone>`<br/>(e.g., `7.0 Preview5`) | Issues that the team is committed to fix in the given milestone. 
 `<Current release>`<br/>(e.g., `.NET 7.0`) | Issues that the team plans to address in the given release.<br/>This commitment is the team's "best attempt", and despite all the best efforts this may not happen.
 [`Future`](https://github.com/dotnet/winforms/milestone/2) | The team is in favor of implementing the feature request/fix the issue.<br/>However, due to ongoing priorities these aren't expected to be worked on in the current release.
-[`Up-for-grabs`](https://github.com/dotnet/winforms/milestone/70) | This milestone contains issues that do not meet the bar for the team's backlog.<br/> However, the team recognizes these issues may generally be useful and would consider community contributions addressing these issues.
+[`Help wanted`](https://github.com/dotnet/winforms/milestone/70) | This milestone contains issues that do not meet the bar for the team's backlog.<br/> However, the team recognizes these issues may generally be useful and would consider community contributions addressing these issues.
 [`VS release`](https://github.com/dotnet/winforms/milestone/28) | Issues with Visual Studio Windows Forms out-of-process designer.
 
 ## Up-for-grabs issues
