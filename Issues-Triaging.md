@@ -19,7 +19,7 @@ Label | Description
 [waiting-review](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Awaiting-review) | The issue or pull-request is waiting for the team's review
 [:beetle: bug](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22%3Abeetle%3A+bug%22) | The issue is recognized as a bug
 [enhancement](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aenhancement) | Product code improvement that does NOT require public API changes/additions
-[up-for-grabs](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aup-for-grabs) | Good issue for external contributors
+[help wanted](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22help%20wanted%22) | Good issue for external contributors
 [good first issue](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3A%22good+first+issue%22) | Issue should be easy to implement, good for first-time contributors
 [ready-to-merge](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aready-to-merge) | Pull-request has been reviewed by one of the team members, but expects more reviews from the team
 [api-suggestion](https://github.com/dotnet/winforms/issues?q=is%3Aopen+label%3Aapi-suggestion) | Early API idea and discussion, it is NOT ready for implementation
